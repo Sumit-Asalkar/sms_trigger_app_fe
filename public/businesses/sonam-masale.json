@@ -1,0 +1,64 @@
+{
+  "slug": "sonam-masale",
+  "businessName": "Sonam Masale & Dryfruits centre",
+  "businessName_mr": "सोनम मसाले अँड ड्रायफ्रूट्स सेंटर",
+  "ownerName": "Sachin Mohan takale\nHarsh Sachin Takale",
+  "ownerName_mr": "सचिन मोहन टकले\nहर्ष सचिन टकले ",
+  "category": "Spices & Dryfruits",
+  "category_mr": "मसाले आणि ड्रायफ्रूट्स",
+  "tagline": "A1 swaccha sundar masale padarth , Mirachi suka meva , Namakin , Sweet and gift box",
+  "tagline_mr": "A1 स्वच्छ सुंदर मसाले पदार्थ, मिरची, सुकामेवा, नमकीन, स्वीट आणि गिफ्ट बॉक्स",
+  "description": "Established in 1961 as 'Takale Masale Wale' (now Sonam Masale & Dryfruits Centre), we have been proudly serving our customers for over 65 years. We specialize in providing a wide variety of premium spices and dry fruits. Delivering authentic taste and uncompromising quality has always been our top priority, and we remain committed to bringing you the very best in the future.",
+  "description_mr": "१९६१ पासून 'टकले मसाले वाले' (सोनम मसाले अँड ड्रायफ्रूट्स सेंटर) या नावाने आम्ही गेली ६५ वर्षे कार्यरत आहोत. मसाला आणि सुकामेवा याबाबतीत आजपर्यंत ग्राहकांना सेवा देत आलो आहोत. दर्जेदार आणि उत्कृष्ट क्वालिटीवर नेहमीच आम्ही भर दिला आहे आणि इथून पुढे सुद्धा देणारच आहोत.",
+  "phone": "+919922630877",
+  "alternatePhone": "+919021744566",
+  "whatsapp": "+919922630877",
+  "email": "",
+  "address": "Nagar palika shopping center 2 , shop number 5 , 6 , jaybhavani medical samor , shalimar watch shejari, vita",
+  "address_mr": "नगरपालिका शॉपिंग सेंटर २, शॉप नंबर ५, ६, जयभवानी मेडिकल समोर, शालिमार वॉच शेजारी, विटा",
+  "mapLink": "https://maps.app.goo.gl/JzBEBhUo7Xki8hFQ6",
+  "hideVisitUs": false,
+  "hours": {
+    "mon": "9:00 AM - 9:00 PM",
+    "tue": "9:00 AM - 9:00 PM",
+    "wed": "9:00 AM - 9:00 PM",
+    "thu": "9:00 AM - 9:00 PM",
+    "fri": "9:00 AM - 9:00 PM",
+    "sat": "9:00 AM - 9:00 PM",
+    "sun": "9:00 AM - 9:00 PM"
+  },
+  "services": [
+    "Premium Quality Spices",
+    "Premium Masala Products",
+    "A1 Quality Dry Fruits & Nuts",
+    "Namkeen & Sweets",
+    "Retail & Wholesale Distribution",
+    "All Types of Chilli Masala",
+    "Chutney Masala",
+    "Special Homemade Masala"
+  ],
+  "services_mr": [
+    "दर्जेदार मसाले पदार्थ",
+    "दर्जेदार मसाला उत्पादने",
+    "A1 क्वालिटी सर्व ड्रायफ्रूट्स आणि नट्स",
+    "नमकीन स्वीट्स",
+    "रिटेल आणि होलसेल वितरण",
+    "सर्व प्रकारचे मिरची मसाले",
+    "चटणी मसाला",
+    "स्पेशल घरगुती मसाला"
+  ],
+  "showInstagramBanner": false,
+  "social": {
+    "instagram": "https://www.instagram.com/sonam_masale_61/",
+    "instagramText": "Sonam Masale",
+    "instagramText_mr": "सोनम मसाले"
+  },
+  "images": {
+    "logo": "/sonammasale.jpg",
+    "banner": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?q=80&w=1600&auto=format&fit=crop"
+  },
+  "theme": {
+    "accentColor": "#f59e0b"
+  }
+}
+
