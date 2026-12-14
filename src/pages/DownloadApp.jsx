@@ -9,7 +9,6 @@ import {
   ExternalLink,
   ClipboardList,
 } from 'lucide-react'
-import { Analytics } from '@vercel/analytics/react'
 
 const GOOGLE_FORM_URL =
   'https://docs.google.com/forms/d/e/1FAIpQLSe7mEqKNCK9P6vMB2FHS5s4yrGQ0CWDnUK8YXLuxYDRmyRHUA/viewform?usp=header'
@@ -190,7 +189,6 @@ export default function DownloadApp() {
           </div>
         </div>
       </footer>
-      <Analytics />
     </main>
   )
 }

@@ -14,7 +14,6 @@ import MobileActionBar from '../components/MobileActionBar.jsx'
 import { hexToRgbChannels } from '../utils/color.js'
 // [UPDATED] Added Instagram + ExternalLink icons for Drive catalog banner
 import { Instagram, ExternalLink, BookOpen } from 'lucide-react'
-import { Analytics } from '@vercel/analytics/react'
 
 
 const STATUS = { LOADING: 'loading', READY: 'ready', NOT_FOUND: 'not_found' }
@@ -186,7 +185,6 @@ export default function BusinessPage() {
       {/* Spacer so the fixed mobile bar never covers footer content */}
       <div className="h-20 sm:hidden" />
       <MobileActionBar business={business} lang={lang} />
-      <Analytics />
     </div>
   )
 }

@@ -1,7 +1,6 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowLeft, ExternalLink, Mail, ShieldCheck } from 'lucide-react'
-import { Analytics } from '@vercel/analytics/react'
 
 const permissions = [
   {
@@ -223,7 +222,6 @@ export default function PrivacyPolicy() {
           </div>
         </article>
       </div>
-      <Analytics />
     </main>
   )
 }
